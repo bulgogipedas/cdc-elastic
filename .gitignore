@@ -1,0 +1,66 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+*.out
+
+# =========================
+# Docker
+# =========================
+*.env
+.env
+docker-data/
+tmp/
+
+# =========================
+# Kafka / CDC / Debezium
+# =========================
+kafka-connect/logs/
+kafka-connect/tmp/
+connect-plugins/*/target/
+
+# Kalau ada config berisi credential
+*.properties
+*.secret
+*.key
+*.pem
+
+# =========================
+# Database / Init data
+# =========================
+*.db
+*.sqlite3
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.bak
+*.tmp

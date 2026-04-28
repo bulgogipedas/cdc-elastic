@@ -1,0 +1,8 @@
+[project]
+name = "cdc-grafana"
+version = "0.1.0"
+description = "CDC e-commerce pipeline with Podman, Debezium, Elasticsearch, Grafana"
+requires-python = ">=3.10"
+dependencies = [
+  "psycopg[binary]>=3.2.0",
+]
